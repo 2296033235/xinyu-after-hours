@@ -1,6 +1,6 @@
 # 心屿 · 下班以后
 
-[**▶ 在线播放影片**](https://2296033235.github.io/xinyu-after-hours/)　 [下载 MP4](https://2296033235.github.io/xinyu-after-hours/xinyu.mp4)　 [查看作品封面](cover.png)　 [中文字幕](subtitles.srt)
+[**▶ 在线播放影片**](https://2296033235.github.io/xinyu-after-hours/)　 [下载分享版](https://2296033235.github.io/xinyu-after-hours/xinyu.mp4)　 [下载高清原片](https://github.com/2296033235/xinyu-after-hours/releases/download/v1.0.0/Xinyu_Male_Master.mp4)　 [查看作品封面](cover.png)　 [中文字幕](subtitles.srt)
 
 [![《心屿 · 下班以后》封面。夜班工位上的耳麦环抱着一座亮灯的小岛。](cover.png)](https://2296033235.github.io/xinyu-after-hours/)
 
